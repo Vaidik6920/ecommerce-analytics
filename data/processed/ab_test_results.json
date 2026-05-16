@@ -1,0 +1,47 @@
+{
+  "checkout": {
+    "test_name": "Checkout Flow Simplification (14-day)",
+    "control_rate": 1.0,
+    "treatment_rate": 0.9845,
+    "lift_absolute_pp": -1.55,
+    "lift_relative_pct": -1.55,
+    "z_statistic": -4.1392,
+    "p_value": 3.5e-05,
+    "significant": "True",
+    "confidence_level": "95%",
+    "ci_95_low_pp": -2.281,
+    "ci_95_high_pp": -0.819,
+    "recommendation": "Do not ship \u274c",
+    "baseline_conversion": 100.0,
+    "n_per_variant": 1097,
+    "test_duration_days": 14,
+    "daily_traffic": 156,
+    "required_sample_per_variant": -100,
+    "sample_adequacy": "\u2705 Adequate"
+  },
+  "review_prompt": {
+    "test_name": "Review Reminder Email \u2014 5-Star Rate (Day+3)",
+    "control_rate": 0.5828,
+    "treatment_rate": 0.662,
+    "lift_absolute_pp": 7.92,
+    "lift_relative_pct": 13.59,
+    "z_statistic": 8.1685,
+    "p_value": 0.0,
+    "significant": "True",
+    "confidence_level": "95%",
+    "ci_95_low_pp": 6.026,
+    "ci_95_high_pp": 9.814,
+    "recommendation": "Ship treatment \u2705"
+  },
+  "free_shipping": {
+    "test_name": "Free Shipping Threshold R$150 \u2192 R$100",
+    "control_mean": 155.55,
+    "treatment_mean": 164.12,
+    "lift_absolute": 8.57,
+    "lift_relative_pct": 5.51,
+    "t_statistic": 1.5987,
+    "p_value": 0.109931,
+    "significant": "False",
+    "recommendation": "Do not ship \u274c"
+  }
+}
